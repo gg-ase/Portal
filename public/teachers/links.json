@@ -5,12 +5,12 @@
       "description": "Our trackers stay in Google Sheets. Each sheet's sharing settings decide who can open it.",
       "links": [
         {
-          "title": "ASE Comets Spelling Tests",
-          "description": "Spelling test scores. Results come in from the Google Forms automatically.",
+          "title": "ASE Comets Assessments",
+          "description": "Test scores. Results come in from the Google Forms automatically.",
           "url": "https://docs.google.com/spreadsheets/d/1atySplPUYZI-cdTXR1R8IeEpB8kbAb2abT_P5W3x97U/edit"
         },
         {
-          "title": "Nebula",
+          "title": "ASE Nebula Assessments",
           "description": "Test scores. Results come in from the Google Forms automatically.",
           "url": "https://docs.google.com/spreadsheets/d/1Z_x4KZGP6PXUL4CSsJm9Cj3hRLMRKGX092siwOrI5Qg/edit"
         }
