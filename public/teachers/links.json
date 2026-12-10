@@ -1,0 +1,31 @@
+{
+  "sections": [
+    {
+      "title": "Assessment trackers",
+      "description": "Our trackers stay in Google Sheets. Each sheet's sharing settings decide who can open it.",
+      "links": [
+        {
+          "title": "Example tracker",
+          "description": "Replace this with the link to a real tracker sheet.",
+          "url": "https://docs.google.com/spreadsheets/"
+        }
+      ]
+    },
+    {
+      "title": "Teacher resources",
+      "description": "Anything else we want in one place.",
+      "links": [
+        {
+          "title": "Portal code on GitHub",
+          "description": "Where we change what's on the portal.",
+          "url": "https://github.com/ggkidsjapan-ASE/Portal"
+        },
+        {
+          "title": "Dungeon Delvers teacher guide",
+          "description": "How to run a session with a class.",
+          "url": "https://github.com/ggkidsjapan-ASE/DungeonDelvers#readme"
+        }
+      ]
+    }
+  ]
+}

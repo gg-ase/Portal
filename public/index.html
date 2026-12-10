@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · GGkids Portal</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/portal.js"></script>
+</head>
+<body data-page="projects">
+  <header class="site-header">
+    <a class="brand" href="/">GGkids <span>Portal</span></a>
+    <nav>
+      <a href="/" aria-current="page">Projects</a>
+      <a href="/teachers/">Teachers</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Projects</h1>
+      <p>Tap a project to open it, or show its QR code on the board so students can scan it with their iPads.</p>
+    </section>
+
+    <div id="projects" class="grid" aria-live="polite">
+      <p class="loading">Loading projects…</p>
+    </div>
+  </main>
+
+  <dialog id="qr-dialog" class="qr-dialog" aria-labelledby="qr-title">
+    <div class="qr-card">
+      <h2 id="qr-title"></h2>
+      <div id="qr-big" class="qr-big"></div>
+      <p id="qr-url" class="qr-url"></p>
+      <form method="dialog"><button class="button">Close</button></form>
+    </div>
+  </dialog>
+</body>
+</html>

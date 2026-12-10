@@ -1,0 +1,146 @@
+/* GGkids Portal styles. Colours are set once here, so they're easy to change. */
+:root {
+  --ink: #1d2433;
+  --muted: #5b6475;
+  --paper: #f6f4ef;
+  --card: #ffffff;
+  --line: #e3dfd6;
+  --accent: #2f5bd3;
+  --accent-ink: #ffffff;
+  --accent-soft: #e8eefc;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgb(29 36 51 / 6%), 0 4px 14px rgb(29 36 51 / 6%);
+  font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); }
+
+/* Header */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.9rem clamp(1rem, 4vw, 2.5rem);
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--accent); }
+.site-header nav { display: flex; gap: 0.25rem; flex-wrap: wrap; }
+.site-header nav a {
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+.site-header nav a:hover { background: var(--paper); color: var(--ink); }
+.site-header nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+.site-header nav .sign-out { margin-left: 0.5rem; border: 1px solid var(--line); }
+
+/* Page */
+main { max-width: 1100px; margin: 0 auto; padding: clamp(1.25rem, 4vw, 2.5rem); }
+.intro h1 { margin: 0 0 0.25rem; font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.intro p { margin: 0 0 1.75rem; color: var(--muted); max-width: 60ch; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Project cards */
+.project { display: flex; gap: 1rem; padding: 1rem; }
+.project h2 { margin: 0; font-size: 1.2rem; }
+.project p { margin: 0.3rem 0 0.6rem; color: var(--muted); font-size: 0.95rem; }
+.card-body { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+
+.qr-thumb {
+  flex: none;
+  width: 108px;
+  height: 108px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+.qr-thumb svg { display: block; width: 100%; height: 100%; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.75rem; padding: 0; list-style: none; }
+.tags li {
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.actions { display: flex; gap: 0.5rem; margin-top: auto; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { filter: brightness(1.08); }
+.button.secondary { background: transparent; color: var(--accent); }
+
+/* Full-screen QR for the classroom board */
+.qr-dialog { padding: 0; border: none; background: transparent; max-width: none; max-height: none; }
+.qr-dialog::backdrop { background: rgb(29 36 51 / 75%); }
+.qr-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 2rem;
+  border-radius: 20px;
+  background: var(--card);
+  text-align: center;
+}
+.qr-card h2 { margin: 0; font-size: clamp(1.4rem, 4vw, 2.4rem); }
+.qr-big { width: min(70vh, 80vw); aspect-ratio: 1; }
+.qr-big svg { display: block; width: 100%; height: 100%; }
+.qr-url { margin: 0; color: var(--muted); font-size: 1.1rem; word-break: break-all; }
+.qr-card form { margin-top: 0.5rem; }
+
+/* Teacher links */
+.link-section + .link-section { margin-top: 2.25rem; }
+.link-section h2 { margin: 0; font-size: 1.3rem; }
+.section-note { margin: 0.2rem 0 1rem; color: var(--muted); }
+.link-card { display: block; padding: 1rem 1.1rem; color: inherit; text-decoration: none; transition: border-color 0.15s; }
+.link-card:hover { border-color: var(--accent); }
+.link-card h3 { margin: 0; font-size: 1.05rem; color: var(--accent); }
+.link-card p { margin: 0.25rem 0 0.5rem; color: var(--muted); font-size: 0.95rem; }
+.link-host { font-size: 0.8rem; color: var(--muted); word-break: break-all; }
+
+.loading, .error { color: var(--muted); }
+.error { color: #b3261e; }
+
+@media (max-width: 420px) {
+  .project { flex-direction: column; }
+  .qr-thumb { width: 100%; height: auto; aspect-ratio: 1; max-width: 200px; }
+}

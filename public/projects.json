@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "title": "Dungeon Delvers",
+      "description": "A team dungeon adventure. Groups join from their iPads while the board shows the map.",
+      "url": "https://dungeon-divers.ggkids-japan-428.workers.dev/",
+      "tags": ["Game", "Groups of 1–4"]
+    },
+    {
+      "title": "Example project",
+      "description": "Copy this entry to add a new game. Delete it once we have a second real project.",
+      "url": "https://example.com/",
+      "tags": ["Example"]
+    }
+  ]
+}
