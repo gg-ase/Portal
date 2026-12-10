@@ -4,44 +4,51 @@ Our trackers are Google Sheets. Find them on the **Teachers** page of the portal
 
 ## How results get into a tracker
 
-Students take each test as a **Google Form**. When they submit, their answers go into the tracker automatically, so there's nothing to copy across.
+Students take each test as a **Google Form**. When they submit it, their answers go into the tracker automatically, so there's nothing to copy across.
 
 Each test has its own tab at the bottom of the sheet. In each tab:
 
 - Each row is a student.
-- Each question has a tick box: ticked means the answer was right.
+- Each question has a tick box. Ticked means the answer was right.
 - **Total** adds up the score.
 
-<!-- TODO: add a screenshot of a test tab. Use a copy with made-up names, not real student data. -->
+## The tracker buttons
 
-## Moving around a tracker
+Everything is done with these buttons in the tracker:
 
-- Use the tabs at the bottom of the sheet to open a test.
-- **Return Home** at the top of each test tab takes you back to the **HOME** tab.
+![The tracker buttons and what each one does](images/tracker-buttons.png)
+
+> **Use a computer for the buttons.** The buttons don't work in the Google Sheets app on iPad. On an iPad you can still open the tracker and check scores.
 
 ## Adding a new test
 
-<!-- TODO: check these steps against the real tracker and add screenshots. -->
+1. Click **New Sheet and Form**.
+2. Type the test's name, such as **Nouns 3**.
+3. The tracker makes a new tab for the test and a Google Form to go with it. Results from that form come into the new tab automatically.
 
-1. Make the test in Google Forms.
-2. Make a new tab for it by copying the **TEMPLATE** tab. Don't edit or rename TEMPLATE itself.
-3. Give the new tab the test's name, such as **Nouns 3**.
-4. Connect the form to the tracker so results arrive automatically.
+Don't edit or rename the **TEMPLATE** tab. Every new test is copied from it.
 
-## Charts and reports
+<!-- TODO: add where to find the new form and how to share it with students, with screenshots. -->
 
-The tracker can make charts:
+## Checking who still needs to take a test
 
-- **Class chart:** every student's score on one test, with the class average, highest and lowest scores.
-- **Student chart:** one student's scores across tests.
-- **Student vs class:** one student's scores compared with the class average.
+1. Click **Missing Tests**.
+2. You'll see each student who hasn't taken a test, with a QR code and form link for each test they've missed.
+3. Show the QR code, or send the link, so they can catch up.
 
-Each chart has a **Print** button, which is useful for parent meetings.
+## Making charts
 
-<!-- TODO: add how to open each chart in the real tracker, with screenshots. -->
+1. Click **Class Chart**, **Student Chart** or **Vs Average**.
+2. Choose the test, or the student and tests, when it asks.
+3. The chart opens in the sheet.
 
-> **Use a computer for charts.** The buttons and menus that make charts don't work in the Google Sheets app on iPad. On an iPad you can still view and check scores.
+<!-- TODO: add a screenshot of each chart, using made-up names rather than real student data. -->
+
+## Moving around
+
+- Click **Menu** to jump to any tab.
+- **Return Home** at the top of each test tab takes you back to the **HOME** tab.
 
 ## Keeping scores private
 
-The trackers contain student names and scores. Keep each tracker's sharing set to **Restricted** (**Share → General access**) and add only teachers or the GGkids account. Never use **Anyone with the link**.
+The trackers contain student names and scores. Keep each tracker's sharing set to **Restricted** (**Share → General access**), and add only teachers or the GGkids account. Never use **Anyone with the link**.
