@@ -2,7 +2,7 @@
 
 You can change what's on the portal in your browser on GitHub. You don't need to install anything. The live site updates by itself a minute or two after you save.
 
-Everything is in the [Portal repository](https://github.com/ggkidsjapan-ASE/Portal). You'll need to be signed in to GitHub with access to the school organization.
+Everything is in the [Portal repository](https://github.com/ggkidsjapan-ASE/Portal). You'll need to be signed in to GitHub with an account that can edit the ggkidsjapan-ASE repos.
 
 ## Editing a file on GitHub
 
