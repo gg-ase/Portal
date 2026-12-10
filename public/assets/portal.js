@@ -1,11 +1,13 @@
 // Builds the Projects and Teachers pages from the JSON files.
 // To change what's listed, edit /projects.json or /teachers/links.json, not this file.
 import qrcode from "/vendor/qrcode.mjs";
+import { renderMarkdown } from "/assets/markdown.js";
 
 const page = document.body.dataset.page;
 
 if (page === "projects") renderProjects();
 if (page === "teachers") renderTeacherLinks();
+if (page === "help") renderHelp();
 
 // ---------- Projects ----------
 
@@ -72,16 +74,79 @@ async function renderTeacherLinks() {
           "div",
           { class: "grid" },
           section.links.map((link) =>
-            el("a", { class: "card link-card", href: safeUrl(link.url), target: "_blank", rel: "noopener" }, [
+            el("a", { class: "card link-card", href: safeUrl(link.url), ...newTabIfExternal(link.url) }, [
               el("h3", {}, [link.title]),
               el("p", {}, [link.description || ""]),
-              el("span", { class: "link-host" }, [shortUrl(safeUrl(link.url))]),
+              el("span", { class: "link-host" }, [linkLabel(safeUrl(link.url))]),
             ]),
           ),
         ),
       ]),
     ),
   );
+}
+
+// ---------- Help ----------
+// /help/ lists the guides. /help/?guide=<id> shows one guide from /help/guides/<id>.md.
+
+const guideLink = (id) => `/help/?guide=${encodeURIComponent(id)}`;
+
+async function renderHelp() {
+  const target = document.getElementById("help");
+  const id = new URLSearchParams(location.search).get("guide");
+  const data = await loadJson("/help/guides.json", target);
+  if (!data) return;
+
+  const guide = data.guides.find((g) => g.id === id);
+  if (id && guide) return renderGuide(target, guide, data.guides);
+
+  document.title = "Help · GGkids Portal";
+  target.replaceChildren(
+    el("section", { class: "intro" }, [
+      el("h1", {}, ["Help"]),
+      el("p", {}, ["Step-by-step guides for our projects and trackers."]),
+    ]),
+    el(
+      "div",
+      { class: "grid" },
+      data.guides.map((g) =>
+        el("a", { class: "card link-card", href: guideLink(g.id) }, [
+          el("h3", {}, [g.title]),
+          el("p", {}, [g.description || ""]),
+        ]),
+      ),
+    ),
+  );
+}
+
+async function renderGuide(target, guide, allGuides) {
+  const fileUrl = new URL(`/help/guides/${guide.id}.md`, location.origin).href;
+  let source;
+  try {
+    const response = await fetch(fileUrl, { cache: "no-cache" });
+    if (!response.ok) throw new Error(`${fileUrl} returned ${response.status}`);
+    source = await response.text();
+  } catch (error) {
+    console.error(error);
+    target.replaceChildren(el("p", { class: "error" }, [`Couldn't load the guide "${guide.title}".`]));
+    return;
+  }
+
+  document.title = `${guide.title} · Help · GGkids Portal`;
+  const article = el("article", { class: "guide" });
+  article.innerHTML = renderMarkdown(source, fileUrl, guideLink);
+
+  const others = allGuides.filter((g) => g.id !== guide.id);
+  target.replaceChildren(
+    el("p", { class: "back" }, [el("a", { href: "/help/" }, ["← All guides"])]),
+    article,
+    el("nav", { class: "more-guides", "aria-label": "Other guides" }, [
+      el("h2", {}, ["Other guides"]),
+      el("ul", {}, others.map((g) => el("li", {}, [el("a", { href: guideLink(g.id) }, [g.title])]))),
+    ]),
+  );
+
+  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 }
 
 // ---------- Helpers ----------
@@ -121,6 +186,24 @@ function shortUrl(value) {
   try {
     const url = new URL(value);
     return (url.host + url.pathname).replace(/\/$/, "");
+  } catch {
+    return value;
+  }
+}
+
+// Links to other sites open in a new tab; links within the portal don't.
+function newTabIfExternal(value) {
+  return new URL(safeUrl(value), location.origin).origin === location.origin ? {} : { target: "_blank", rel: "noopener" };
+}
+
+// A friendly name for where a link goes, e.g. "Google Sheets" instead of a long address.
+function linkLabel(value) {
+  const googleApps = { spreadsheets: "Google Sheets", document: "Google Docs", forms: "Google Forms", presentation: "Google Slides" };
+  try {
+    const url = new URL(value);
+    if (url.origin === location.origin) return "GGkids Portal";
+    if (url.host === "docs.google.com") return googleApps[url.pathname.split("/")[1]] || "Google Drive";
+    return shortUrl(value);
   } catch {
     return value;
   }

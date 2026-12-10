@@ -5,9 +5,14 @@
       "description": "Our trackers stay in Google Sheets. Each sheet's sharing settings decide who can open it.",
       "links": [
         {
-          "title": "Example tracker",
-          "description": "Replace this with the link to a real tracker sheet.",
-          "url": "https://docs.google.com/spreadsheets/"
+          "title": "ASE Comets Spelling Tests",
+          "description": "Spelling test scores. Results come in from the Google Forms automatically.",
+          "url": "https://docs.google.com/spreadsheets/d/1atySplPUYZI-cdTXR1R8IeEpB8kbAb2abT_P5W3x97U/edit"
+        },
+        {
+          "title": "Nebula",
+          "description": "Test scores. Results come in from the Google Forms automatically.",
+          "url": "https://docs.google.com/spreadsheets/d/1Z_x4KZGP6PXUL4CSsJm9Cj3hRLMRKGX092siwOrI5Qg/edit"
         }
       ]
     },
@@ -21,9 +26,9 @@
           "url": "https://github.com/ggkidsjapan-ASE/Portal"
         },
         {
-          "title": "Dungeon Delvers teacher guide",
-          "description": "How to run a session with a class.",
-          "url": "https://github.com/ggkidsjapan-ASE/DungeonDelvers#readme"
+          "title": "All guides",
+          "description": "How to use our projects, trackers and the portal.",
+          "url": "/help/"
         }
       ]
     }

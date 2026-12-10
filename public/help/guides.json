@@ -1,0 +1,24 @@
+{
+  "guides": [
+    {
+      "id": "using-the-portal",
+      "title": "Using the portal",
+      "description": "Opening projects, showing QR codes on the board, and signing in to the Teachers page."
+    },
+    {
+      "id": "dungeon-delvers",
+      "title": "Running Dungeon Delvers",
+      "description": "Setting up a game, getting groups to join, and what to watch during play."
+    },
+    {
+      "id": "assessment-trackers",
+      "title": "Using the assessment trackers",
+      "description": "Opening a tracker, how test results arrive, and making charts."
+    },
+    {
+      "id": "adding-to-the-portal",
+      "title": "Adding to the portal",
+      "description": "Adding a project, a tracker link or a new guide, using GitHub in the browser."
+    }
+  ]
+}

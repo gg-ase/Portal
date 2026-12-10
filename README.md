@@ -6,6 +6,7 @@ One place for our projects and teacher resources.
 | --- | --- | --- |
 | **Projects** (`/`) | Anyone with the link | Our games, each with a link and a QR code students can scan |
 | **Teachers** (`/teachers/`) | Teachers, after signing in with the GGkids Gmail account | Assessment tracker links and other resources |
+| **Help** (`/help/`) | Anyone with the link | Guides for our projects, trackers and the portal |
 
 The portal is a plain website with no build step. Cloudflare serves the files in `public/`, and every merge to `main` updates the live site automatically.
 
@@ -28,6 +29,8 @@ The QR code is made from `url` automatically.
 
 **Add a tracker or resource:** edit [`public/teachers/links.json`](public/teachers/links.json). Links are grouped into sections, so you can add a link to an existing section or add a whole new section.
 
+**Add a guide:** write it as a Markdown file in [`public/help/guides`](public/help/guides), put its screenshots in `public/help/guides/images`, and list it in [`public/help/guides.json`](public/help/guides.json). The [Adding to the portal](public/help/guides/adding-to-the-portal.md) guide has the details.
+
 Remember the commas between entries. If a page shows "Couldn't load…", the JSON has a typo.
 
 ## Folder layout
@@ -39,9 +42,15 @@ public/
   teachers/
     index.html         Teachers page (behind sign-in)
     links.json         Tracker and resource links
+  help/
+    index.html         Help page (guide list and guide viewer)
+    guides.json        The list of guides
+    guides/*.md        The guides, written in Markdown
+    guides/images/     Screenshots used in the guides
   assets/
     style.css          Colours and layout
     portal.js          Builds the pages from the JSON files
+    markdown.js        Turns the guides into web pages
   vendor/qrcode.mjs    QR code generator (MIT licence, Kazuhiko Arase)
   404.html             "Page not found"
 wrangler.jsonc         Cloudflare settings
