@@ -203,6 +203,7 @@ function linkLabel(value) {
     const url = new URL(value);
     if (url.origin === location.origin) return "GGkids Portal";
     if (url.host === "docs.google.com") return googleApps[url.pathname.split("/")[1]] || "Google Drive";
+    if (url.host === "drive.google.com") return url.pathname.includes("/folders/") ? "Google Drive folder" : "Google Drive";
     return shortUrl(value);
   } catch {
     return value;

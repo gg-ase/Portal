@@ -21,6 +21,21 @@
       "description": "Anything else we want in one place.",
       "links": [
         {
+          "title": "Library",
+          "description": "The library books list: what we have, and who has borrowed what.",
+          "url": "https://docs.google.com/spreadsheets/d/1rk8MBdN4CLgpUXxDmUXpbnbkWV7byRsls-7X93RBNTQ/edit"
+        },
+        {
+          "title": "Lesson plans",
+          "description": "Our lesson plans folder.",
+          "url": "https://drive.google.com/drive/folders/14p9dVtVPYxkubv06vSi6QitVhDBO9gUe"
+        },
+        {
+          "title": "Programming lessons",
+          "description": "Our programming lessons folder.",
+          "url": "https://drive.google.com/drive/folders/15CPo7VnE0U8pMeWCD_TF3APypYHXSPr_"
+        },
+        {
           "title": "Portal code on GitHub",
           "description": "Where we change what's on the portal.",
           "url": "https://github.com/ggkidsjapan-ASE/Portal"
