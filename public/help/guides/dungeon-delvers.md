@@ -47,4 +47,4 @@ Keep the host screen open on the board. It shows the shared map, each group's he
 
 ## The full guide
 
-The [Dungeon Delvers guide](https://github.com/ggkidsjapan-ASE/DungeonDelvers#readme) explains the rules in detail: stats, classes, battles, items and the workshops.
+The [Dungeon Delvers guide](https://github.com/gg-ase/DungeonDelvers#readme) explains the rules in detail: stats, classes, battles, items and the workshops.

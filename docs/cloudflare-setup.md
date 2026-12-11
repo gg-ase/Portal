@@ -5,7 +5,7 @@ You only do this once. Screenshots will be added to these steps.
 ## 1. Deploy the portal
 
 1. In the Cloudflare dashboard, go to **Workers & Pages → Create application**, then choose **GitHub**.
-2. Pick **ggkidsjapan-ASE/Portal**. If it isn't listed, update the Cloudflare GitHub app's access in GitHub to include the Portal repo.
+2. Pick **gg-ase/Portal**. If it isn't listed, update the Cloudflare GitHub app's access on the gg-ase organisation in GitHub to include the Portal repo.
 3. Check the settings:
    - **Project name:** `portal`. This must match `name` in `wrangler.jsonc`, or the deploy fails.
    - **Build command:** leave it empty.
