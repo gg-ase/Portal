@@ -17,6 +17,26 @@
         "Game",
         "itch.io"
       ]
+    },
+    {
+      "title": "Moonlight Village",
+      "description": "A Halloween mystery for the whole class. Students read clues, question each other and find the hidden werewolf.",
+      "url": "https://moonlight-village-classroom.oliverguido.chatgpt.site/",
+      "tags": [
+        "Game",
+        "Whole class",
+        "Halloween"
+      ]
+    },
+    {
+      "title": "Ghost Hunter",
+      "description": "An AR ghost hunt. Students look around a haunted graveyard through the iPad camera and catch the ghosts.",
+      "url": "https://ghost-hunter-8yc.pages.dev/",
+      "tags": [
+        "Game",
+        "AR",
+        "iPad"
+      ]
     }
   ]
 }
