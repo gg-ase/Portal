@@ -100,7 +100,7 @@ async function renderHelp() {
   const guide = data.guides.find((g) => g.id === id);
   if (id && guide) return renderGuide(target, guide, data.guides);
 
-  document.title = "Help · GGkids Portal";
+  document.title = "Help · GG ASE Portal";
   target.replaceChildren(
     el("section", { class: "intro" }, [
       el("h1", {}, ["Help"]),
@@ -132,7 +132,7 @@ async function renderGuide(target, guide, allGuides) {
     return;
   }
 
-  document.title = `${guide.title} · Help · GGkids Portal`;
+  document.title = `${guide.title} · Help · GG ASE Portal`;
   const article = el("article", { class: "guide" });
   article.innerHTML = renderMarkdown(source, fileUrl, guideLink);
 
@@ -201,7 +201,7 @@ function linkLabel(value) {
   const googleApps = { spreadsheets: "Google Sheets", document: "Google Docs", forms: "Google Forms", presentation: "Google Slides" };
   try {
     const url = new URL(value);
-    if (url.origin === location.origin) return "GGkids Portal";
+    if (url.origin === location.origin) return "GG ASE Portal";
     if (url.host === "docs.google.com") return googleApps[url.pathname.split("/")[1]] || "Google Drive";
     if (url.host === "drive.google.com") return url.pathname.includes("/folders/") ? "Google Drive folder" : "Google Drive";
     return shortUrl(value);

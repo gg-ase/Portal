@@ -1,4 +1,4 @@
-# GGkids Portal
+# GG ASE Portal
 
 One place for our projects and teacher resources.
 
