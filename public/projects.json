@@ -37,6 +37,16 @@
         "AR",
         "iPad"
       ]
+    },
+    {
+      "title": "Classroom Music",
+      "description": "Make music on the iPads. Loop Machine lets students build their own song, and Tablet Orchestra has the class play a piece together.",
+      "url": "https://classroom-loop-diagnostic.ggkids-japan-428.workers.dev/",
+      "tags": [
+        "Music",
+        "Whole class",
+        "iPad"
+      ]
     }
   ]
 }
