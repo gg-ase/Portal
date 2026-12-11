@@ -44,6 +44,31 @@ Don't edit or rename the **TEMPLATE** tab. Every new test is copied from it.
 
 <!-- TODO: add a screenshot of each chart, using made-up names rather than real student data. -->
 
+## Making a student report
+
+A student report is a PDF of one student's results, ready to share with them or their family.
+
+1. Click **Student Report**. It takes about 10 seconds to read every test.
+2. Choose the **Student**. The tests they've taken are ticked for you. Tests they haven't taken are shown in orange as **(not taken)**.
+3. Tick or untick tests to choose which ones go in the report. **All taken** ticks every test they've taken, and **None** clears them all.
+4. Choose whether to **Show class average** and **Show which questions were right**.
+5. Type anything you'd like to say about their results in the **Comments** box under the preview.
+6. Check the preview, then click **Download PDF**.
+
+The report shows:
+
+- how many tests they've taken and their average score
+- their score and percentage for each test, with the class average
+- a bar chart comparing them with the class: green is the student and grey is the class average
+- the words or answers they got right, and the ones to practise
+- your comments
+
+If the PDF doesn't download, click **Save it to Drive instead**. The PDF is saved in the same Drive folder as the tracker. You can also click **Print** and choose **Save as PDF**.
+
+> **Comments aren't saved.** The tracker keeps your comments only while the report window is open. Download the PDF before you close it.
+
+A student who scored 0 on a test is counted as not having taken it, the same as in **Missing Tests**. The class average counts only the students who took the test.
+
 ## Moving around
 
 - Click **Menu** to jump to any tab.
@@ -52,3 +77,5 @@ Don't edit or rename the **TEMPLATE** tab. Every new test is copied from it.
 ## Keeping scores private
 
 The trackers contain student names and scores. Keep each tracker's sharing set to **Restricted** (**Share → General access**), and add only teachers or the GGkids account. Never use **Anyone with the link**.
+
+Student reports contain a student's name and scores too. Share each one only with that student or their family.
