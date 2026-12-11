@@ -44,16 +44,24 @@ Don't edit or rename the **TEMPLATE** tab. Every new test is copied from it.
 
 <!-- TODO: add a screenshot of each chart, using made-up names rather than real student data. -->
 
-## Making a student report
+## Making student reports
 
-A student report is a PDF of one student's results, ready to share with them or their family.
+A student report is a PDF of one student's results, ready to share with them or their family. You can make reports for one student or for several students at once.
 
 1. Click **Student Report**. It takes about 10 seconds to read every test.
-2. Choose the **Student**. The tests they've taken are ticked for you. Tests they haven't taken are shown in orange as **(not taken)**.
-3. Tick or untick tests to choose which ones go in the report. **All taken** ticks every test they've taken, and **None** clears them all.
-4. Choose whether to **Show class average** and **Show which questions were right**.
-5. Type anything you'd like to say about their results in the **Comments** box under the preview.
-6. Check the preview, then click **Download PDF**.
+2. Under **Students**, tick each student who needs a report. **All** ticks the whole class, and **None** clears them all.
+3. Tick the tests to include. The same tests are used for every report. **All taken** ticks every test the ticked students have taken, and **None** clears them all.
+4. Choose your options. They're explained below.
+5. Add comments for each student. Choose a student under **Preview**, check their report, and type in the **Comments** box under it. Each student has their own comments. When you tick a student, the preview switches to them.
+6. Click **Download PDF**. With several students ticked, the button says how many, such as **Download 5 PDFs**, and you get one zip file with a PDF for each student. Open the zip to see the PDFs.
+
+Making lots of PDFs can take a minute.
+
+The options:
+
+- **Leave out tests they haven't taken** keeps each report to that student's own tests. Untick it to show the missing tests as **Not taken yet**.
+- **Show class average** adds the class average and a grey bar.
+- **Show which questions were right** lists the words or answers they got right, and the ones to practise.
 
 The report shows:
 
@@ -63,11 +71,11 @@ The report shows:
 - the words or answers they got right, and the ones to practise
 - your comments
 
-If the PDF doesn't download, click **Save it to Drive instead**. The PDF is saved in the same Drive folder as the tracker. You can also click **Print** and choose **Save as PDF**.
+If the download doesn't appear, click **Save to Drive instead**. One PDF is saved in the same Drive folder as the tracker. Several PDFs are saved in a new folder there, named with today's date. For one student, you can also click **Print** and choose **Save as PDF**.
 
-> **Comments aren't saved.** The tracker keeps your comments only while the report window is open. Download the PDF before you close it.
+> **Comments aren't saved.** The tracker keeps your comments only while the report window is open. Download the PDFs before you close it.
 
-A student who scored 0 on a test is counted as not having taken it, the same as in **Missing Tests**. The class average counts only the students who took the test.
+In the test list, orange **(not taken)** refers to the student you're previewing. A student who scored 0 on a test is counted as not having taken it, the same as in **Missing Tests**. The class average counts only the students who took the test.
 
 ## Moving around
 
